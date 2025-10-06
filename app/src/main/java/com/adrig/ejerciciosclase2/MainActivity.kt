@@ -3,6 +3,7 @@ package com.adrig.ejerciciosclase2
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.adrig.ejerciciosclase2.Ejercicio_Intents.Ejercicio_Intents
 import com.adrig.ejerciciosclase2.databinding.ActivityMainBinding
 
@@ -12,6 +13,9 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        Thread.sleep(3000)
+        installSplashScreen()
 
         //Inflamos el layout
         binding = ActivityMainBinding.inflate(layoutInflater)
