@@ -45,11 +45,18 @@ dependencies {
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
+    implementation(libs.androidx.navigation.fragment.ktx)
+    implementation(libs.androidx.navigation.ui.ktx)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 
     //Splash screen
     implementation("androidx.core:core-splashscreen:1.0.0")
+    //Fragments
+    implementation("androidx.fragment:fragment:1.8.9")
+    implementation("androidx.fragment:fragment-ktx:1.8.9")
 
+    //Navegacion
+    implementation("androidx.navigation:navigation-ui-ktx:2.9.5")
 }

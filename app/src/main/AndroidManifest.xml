@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.EjerciciosClase2">
         <activity
+            android:name=".EjercicioReciclerView"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.pruevaFragments"
+            android:exported="false" />
+        <activity
             android:name=".Ejercicio_Intents.Ejercicio_Intents2"
             android:exported="true" />
         <activity
@@ -19,8 +25,8 @@
             android:exported="true" />
         <activity
             android:name=".MainActivity"
-            android:theme="@style/Theme.AppCompat.SplashScreen"
-            android:exported="true">
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.SplashScreen">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
