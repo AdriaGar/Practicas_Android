@@ -5,6 +5,7 @@ import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.adrig.ejerciciosclase2.Ejercicio_Intents.Ejercicio_Intents
+import com.adrig.ejerciciosclase2.databinding.ActivityEjercicioReciclerViewBinding
 import com.adrig.ejerciciosclase2.databinding.ActivityMainBinding
 import com.adrig.ejerciciosclase2.fragments.pruevaFragments
 import com.adrig.ejerciciosclase2.navegacion.navegacionFragments
@@ -30,6 +31,10 @@ class MainActivity : AppCompatActivity() {
 
         binding.buttonEjercicioFragments.setOnClickListener {
             val intent = Intent(this, pruevaFragments::class.java)
+            startActivity(intent)
+        }
+        binding.buttonEjercicioReciclerView.setOnClickListener {
+            val intent = Intent(this, EjercicioReciclerView::class.java)
             startActivity(intent)
         }
         binding.buttonEjercicioNav.setOnClickListener {
