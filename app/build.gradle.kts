@@ -58,5 +58,6 @@ dependencies {
     implementation("androidx.fragment:fragment-ktx:1.8.9")
 
     //Navegacion
+    implementation("androidx.navigation:navigation-fragment:2.9.5")
     implementation("androidx.navigation:navigation-ui-ktx:2.9.5")
 }

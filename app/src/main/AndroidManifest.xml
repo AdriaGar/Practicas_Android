@@ -12,11 +12,14 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.EjerciciosClase2">
         <activity
+            android:name=".navegacion.navegacionFragments"
+            android:exported="true" />
+        <activity
             android:name=".EjercicioReciclerView"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".fragments.pruevaFragments"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".Ejercicio_Intents.Ejercicio_Intents2"
             android:exported="true" />
