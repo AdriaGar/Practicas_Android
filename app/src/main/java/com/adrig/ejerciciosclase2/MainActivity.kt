@@ -9,6 +9,7 @@ import com.adrig.ejerciciosclase2.databinding.ActivityEjercicioReciclerViewBindi
 import com.adrig.ejerciciosclase2.databinding.ActivityMainBinding
 import com.adrig.ejerciciosclase2.fragments.pruevaFragments
 import com.adrig.ejerciciosclase2.navegacion.navegacionFragments
+import com.adrig.ejerciciosclase2.viewmodel.viewmodel
 
 class MainActivity : AppCompatActivity() {
 
@@ -39,6 +40,11 @@ class MainActivity : AppCompatActivity() {
         }
         binding.buttonEjercicioNav.setOnClickListener {
             val intent = Intent(this, navegacionFragments::class.java)
+            startActivity(intent)
+        }
+
+        binding.buttonviewmodel.setOnClickListener {
+            val intent = Intent(this, viewmodel::class.java)
             startActivity(intent)
         }
     }

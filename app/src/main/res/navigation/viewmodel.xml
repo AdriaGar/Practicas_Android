@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/viewmodel"
+    app:startDestination="@id/alumne">
+
+    <fragment
+        android:id="@+id/alumne"
+        android:name="com.adrig.ejerciciosclase2.viewmodel.alumne"
+        android:label="fragment_alumne"
+        tools:layout="@layout/fragment_alumne" >
+        <action
+            android:id="@+id/action_alumne_to_notes"
+            app:destination="@id/notes" />
+    </fragment>
+    <fragment
+        android:id="@+id/llistat"
+        android:name="com.adrig.ejerciciosclase2.viewmodel.llistat"
+        android:label="fragment_llistat"
+        tools:layout="@layout/fragment_llistat" />
+    <fragment
+        android:id="@+id/notes"
+        android:name="com.adrig.ejerciciosclase2.viewmodel.notes"
+        android:label="fragment_notes"
+        tools:layout="@layout/fragment_notes" >
+        <action
+            android:id="@+id/action_notes_to_llistat"
+            app:destination="@id/llistat" />
+    </fragment>
+</navigation>

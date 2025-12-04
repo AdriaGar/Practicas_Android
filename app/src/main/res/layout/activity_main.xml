@@ -49,8 +49,17 @@
         android:id="@+id/buttonEjercicioNav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="48dp"
+        android:layout_marginTop="8dp"
         android:text="Ejercicio Navegacion"
-        app:layout_constraintTop_toBottomOf="@+id/buttonEjercicioFragments"
+        app:layout_constraintTop_toBottomOf="@+id/buttonEjercicioReciclerView"
+        tools:layout_editor_absoluteX="0dp" />
+
+    <Button
+        android:id="@+id/buttonviewmodel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Ejercicio View Model"
+        app:layout_constraintTop_toBottomOf="@+id/buttonEjercicioNav"
         tools:layout_editor_absoluteX="0dp" />
 </androidx.constraintlayout.widget.ConstraintLayout>
